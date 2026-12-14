@@ -1,0 +1,49 @@
+[ UNIDAD ANTERIOR: Recolección y Validación de datos ]
+                       │
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 1: METADATOS Y BIG DATA (Las 5 V + Dirty Data)         │
+│ "De planillas chicas a millones de datos en tiempo real"    │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (¿Cómo encontramos sentido en tanto dato?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 2: DATA MINING Y PROCESO KDD (5 fases)                 │
+│ "Escarbar y limpiar datos para descubrir patrones ocultos"  │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (¿Cómo pasamos de mirar el pasado a predecir?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 3: LA ESCALERA: IA ──▶ MACHINE LEARNING ──▶ DEEP LEARN. │
+│ "De reglas fijas a máquinas que aprenden solas por capas"   │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (¿Cómo aprende una IA por dentro?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 4: PIEZAS Y CICLO DE VIDA DE LA IA (5 etapas)          │
+│ "Datos + Algoritmos + Entrenamiento (Superv./No Sup./Ref.)" │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (¿Y cuándo la IA deja de clasificar y CREA?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 5: IA GENERATIVA Y LLM (Tokens y Probabilidad)         │
+│ "ChatGPT/Gemini no piensan: predicen el siguiente token"    │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (Si predice por probabilidad, ¿qué sale mal?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 6: DIFICULTADES Y RIESGOS DE LA IA GENERATIVA          │
+│ "Alucinaciones, Caja Negra, Sesgo de automatización, etc."  │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (¿Cómo le pedimos bien para reducir errores?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 7: DISEÑO DE PROMPTS Y BUENAS PRÁCTICAS                │
+│ "Rol + Contexto + Tarea + Formato/Tono + Iteración"         │
+└──────────────────────┬──────────────────────────────────────┘
+                       │  (¿Qué impacto tiene esto en la sociedad?)
+                       ▼
+┌─────────────────────────────────────────────────────────────┐
+│ PASO 8: ÉTICA, REGULACIONES, HERRAMIENTAS Y USOS REALES     │
+│ "Sesgos, Deepfakes, Privacidad + Mapa de apps y medicina"   │
+└─────────────────────────────────────────────────────────────┘
